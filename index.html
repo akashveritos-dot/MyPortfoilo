@@ -1,0 +1,1259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Full Stack Developer Portfolio</title>
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.min.css">
+    <!-- Google Fonts - Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* Custom styles */
+        .wavy-underline {
+            position: relative;
+            display: inline-block;
+        }
+        .wavy-underline::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 4px;
+            width: 100%;
+            height: 4px;
+            background: url("data:image/svg+xml,%3Csvg width='100%25' height='8' viewBox='0 0 200 8' preserveAspectRatio='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0,4 C50,0 150,8 200,4' stroke='%236366F1' stroke-width='8' fill='none' stroke-linecap='round'/%3E%3C/svg%3E") repeat-x;
+            background-size: 200% 100%;
+            z-index: -1;
+        }
+    </style>
+</head>
+<body class="font-['Inter']">
+    <!-- Navigation Bar -->
+    <nav class="fixed top-0 left-0 w-full h-20 bg-white border-b border-gray-200 flex items-center px-16 z-50">
+        <!-- Logo -->
+        <div class="text-2xl font-bold text-black">Full Stack Developer</div>
+        
+        <!-- Navigation Links -->
+        <div class="flex-1 flex justify-center gap-9">
+            <a href="#" class="text-purple-600 font-medium text-sm">Home</a>
+            <a href="#services" class="text-black hover:text-purple-600 transition-colors duration-200 font-medium text-sm">Services</a>
+            <a href="#about" class="text-black hover:text-purple-600 transition-colors duration-200 font-medium text-sm">About</a>
+            <a href="#portfolio" class="text-black hover:text-purple-600 transition-colors duration-200 font-medium text-sm">Portfolio</a>
+            <a href="#process" class="text-black hover:text-purple-600 transition-colors duration-200 font-medium text-sm">Process</a>
+            <a href="#pricing" class="text-black hover:text-purple-600 transition-colors duration-200 font-medium text-sm">Pricing</a>
+            <a href="#" id="contactLink" class="text-black hover:text-purple-600 transition-colors duration-200 font-medium text-sm">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="min-h-[calc(100vh-5rem)] mt-20 bg-gradient-to-b from-[#E8E3FF] to-[#F0EEFF] flex items-end px-4 sm:px-8 md:px-16 pb-0">
+        <div class="container mx-auto grid grid-cols-1 lg:grid-cols-2 gap-20 items-end">
+            <!-- Left Column - Content -->
+            <div class="space-y-8 pb-20 pt-10">
+                <span class="inline-block px-3 py-1.5 text-sm font-medium bg-white border-2 border-black rounded-full">✱ HELLO!</span>
+                
+                <h1 class="text-4xl sm:text-5xl md:text-6xl font-bold leading-tight">
+                    I'm Akash Thakur,<br>
+                    a <span class="wavy-underline">full stack developer.</span>
+                </h1>
+                
+                <p class="text-lg text-gray-700 max-w-lg mb-6">
+                    I'm a freelance product designer based in India, creating user-centered digital experiences that help businesses grow and succeed.
+                </p>
+                
+                <div class="pt-4">
+                    <a href="#portfolio" class="inline-block px-8 py-4 border-2 border-black rounded-xl font-medium hover:bg-black hover:text-white hover:-translate-y-0.5 transition-all duration-200">
+                        See My Works
+                    </a>
+                </div>
+            </div>
+
+            <!-- Right Column - Portrait -->
+            <div class="relative h-full w-full">
+                <div class="relative w-full h-[600px] mx-auto">
+                    <!-- Portrait Frame -->
+                    <div class="absolute bottom-0 left-1/2 -translate-x-1/2 w-[90%] max-w-[800px] h-[calc(100%-40px)] bg-white rounded-t-[400px] overflow-hidden">
+                        <div class="w-full h-full flex justify-center">
+                            <img src="profile picture.png" 
+                                 alt="Akash Thakur" 
+                                 class="h-full w-auto object-cover"
+                                 style="object-position: center;">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-white scroll-mt-20">
+        <div class="container mx-auto px-6">
+            <!-- Section Header -->
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="inline-block px-4 py-1.5 text-sm font-medium bg-purple-100 text-purple-600 rounded-full mb-4">SERVICES</span>
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">Full Stack Development <span class="text-purple-600">Services</span></h2>
+                <p class="text-lg text-gray-600">Comprehensive solutions from frontend to backend, delivering seamless digital experiences</p>
+            </div>
+            
+            <!-- Tech Icons Row with Floating Animation -->
+            <style>
+                @keyframes float {
+                    0% { transform: translateY(0px); }
+                    50% { transform: translateY(-15px); }
+                    100% { transform: translateY(0px); }
+                }
+                .tech-icon {
+                    width: 80px;
+                    height: 80px;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    animation: float 4s ease-in-out infinite;
+                    filter: grayscale(100%) contrast(0.8);
+                    transition: all 0.3s ease;
+                }
+                .tech-icon:hover {
+                    filter: grayscale(0%) contrast(1);
+                    transform: scale(1.1) translateY(-5px);
+                }
+                .tech-icon img {
+                    max-width: 100%;
+                    height: auto;
+                }
+            </style>
+            <div class="flex justify-center items-center gap-8 mb-12 flex-wrap">
+                <div class="tech-icon" style="animation-delay: 0s;">
+                    <img src="https://img.icons8.com/?size=100&id=20909&format=png&color=000000" alt="HTML">
+                </div>
+                <div class="tech-icon" style="animation-delay: 0.5s;">
+                    <img src="https://img.icons8.com/?size=100&id=7gdY5qNXaKC0&format=png&color=000000" alt="CSS">
+                </div>
+                <div class="tech-icon" style="animation-delay: 1s;">
+                    <img src="https://img.icons8.com/?size=100&id=PXTY4q2Sq2lG&format=png&color=000000" alt="JavaScript">
+                </div>
+                <div class="tech-icon" style="animation-delay: 1.5s;">
+                    <img src="https://img.icons8.com/?size=100&id=123603&format=png&color=000000" alt="React">
+                </div>
+                <div class="tech-icon" style="animation-delay: 2s;">
+                    <img src="https://img.icons8.com/?size=100&id=hsPbhkOH4FMe&format=png&color=000000" alt="Node.js">
+                </div>
+                <div class="tech-icon" style="animation-delay: 2.5s;">
+                    <img src="https://img.icons8.com/?size=100&id=74402&format=png&color=000000" alt="MongoDB">
+                </div>
+                <div class="tech-icon" style="animation-delay: 3s;">
+                    <img src="https://img.icons8.com/?size=100&id=9nLaR5KFGjN0&format=png&color=000000" alt="MySQL">
+                </div>
+            </div>
+
+            <!-- Services Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="group bg-white rounded-2xl border border-gray-100 p-8 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-2 relative overflow-hidden">
+                    <div class="absolute -top-6 -right-6 w-32 h-32 opacity-10 group-hover:opacity-20 transition-opacity duration-300 flex items-center justify-center">
+                        <i data-lucide="code-2" class="w-20 h-20 text-purple-500"></i>
+                    </div>
+                    <div class="relative z-10">
+                        <div class="w-16 h-16 bg-gradient-to-br from-purple-100 to-indigo-100 rounded-xl flex items-center justify-center mb-6 group-hover:from-purple-600 group-hover:to-indigo-600 group-hover:text-white transition-colors duration-300 shadow-md">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-3 group-hover:text-purple-600 transition-colors duration-300">Frontend Development</h3>
+                        <p class="text-gray-600 mb-4">Crafting responsive, interactive user interfaces with React, Vue.js, or Angular that deliver exceptional user experiences.</p>
+                        <ul class="space-y-2">
+                            <li class="flex items-center text-gray-600">
+                                <svg class="w-5 h-5 text-purple-500 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                Responsive Design
+                            </li>
+                            <li class="flex items-center text-gray-600">
+                                <svg class="w-5 h-5 text-purple-500 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                UI/UX Implementation
+                            </li>
+                            <li class="flex items-center text-gray-600">
+                                <svg class="w-5 h-5 text-purple-500 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                Performance Optimization
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="group bg-white rounded-2xl border border-gray-100 p-8 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-2 relative overflow-hidden">
+                    <div class="absolute -top-6 -right-6 w-32 h-32 opacity-10 group-hover:opacity-20 transition-opacity duration-300 flex items-center justify-center">
+                        <i data-lucide="server" class="w-20 h-20 text-blue-500"></i>
+                    </div>
+                    <div class="relative z-10">
+                        <div class="w-16 h-16 bg-gradient-to-br from-purple-100 to-indigo-100 rounded-xl flex items-center justify-center mb-6 group-hover:from-purple-600 group-hover:to-indigo-600 group-hover:text-white transition-colors duration-300 shadow-md">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-3 group-hover:text-purple-600 transition-colors duration-300">Backend Development</h3>
+                        <p class="text-gray-600 mb-4">Building robust, scalable server-side applications with Node.js, Python, or Java to power your digital solutions.</p>
+                        <ul class="space-y-2">
+                            <li class="flex items-center text-gray-600">
+                                <svg class="w-5 h-5 text-purple-500 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                API Development
+                            </li>
+                            <li class="flex items-center text-gray-600">
+                                <svg class="w-5 h-5 text-purple-500 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                Database Design
+                            </li>
+                            <li class="flex items-center text-gray-600">
+                                <svg class="w-5 h-5 text-purple-500 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                Server Architecture
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="group bg-white rounded-2xl border border-gray-100 p-8 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-2 relative overflow-hidden">
+                    <div class="absolute -top-6 -right-6 w-32 h-32 opacity-10 group-hover:opacity-20 transition-opacity duration-300 flex items-center justify-center">
+                        <i data-lucide="cloud" class="w-20 h-20 text-green-500"></i>
+                    </div>
+                    <div class="relative z-10">
+                        <div class="w-16 h-16 bg-gradient-to-br from-purple-100 to-indigo-100 rounded-xl flex items-center justify-center mb-6 group-hover:from-purple-600 group-hover:to-indigo-600 group-hover:text-white transition-colors duration-300 shadow-md">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-3 group-hover:text-purple-600 transition-colors duration-300">DevOps & Deployment</h3>
+                        <p class="text-gray-600 mb-4">Streamlining development workflows and ensuring smooth deployment with modern CI/CD pipelines and cloud solutions.</p>
+                        <ul class="space-y-2">
+                            <li class="flex items-center text-gray-600">
+                                <svg class="w-5 h-5 text-purple-500 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                CI/CD Pipelines
+                            </li>
+                            <li class="flex items-center text-gray-600">
+                                <svg class="w-5 h-5 text-purple-500 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                Cloud Solutions
+                            </li>
+                            <li class="flex items-center text-gray-600">
+                                <svg class="w-5 h-5 text-purple-500 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                Containerization
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CTA -->
+            <div class="mt-16 text-center">
+                <h3 class="text-2xl font-bold text-gray-900 mb-6">Ready to start your project?</h3>
+                <a href="#contact" class="inline-block px-8 py-4 bg-gradient-to-r from-purple-600 to-indigo-600 text-white font-medium rounded-xl hover:opacity-90 transition-opacity duration-300 shadow-lg hover:shadow-xl">
+                    Get in Touch
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-gray-50 scroll-mt-20">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col lg:flex-row">
+                <!-- Left Column - Image with Animation -->
+                <div class="lg:w-1/2 mb-12 lg:mb-0 lg:pr-12">
+                    <div class="relative h-full">
+                        <div class="absolute -inset-4 bg-gradient-to-r from-purple-400 to-blue-500 rounded-2xl opacity-75 blur-xl group-hover:opacity-100 transition duration-1000 group-hover:duration-200"></div>
+                        <div class="relative overflow-hidden rounded-2xl shadow-2xl h-full">
+                            <img src="about picture.png" alt="Akash Thakur" class="w-full h-full object-cover">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column - Content -->
+                <div class="lg:w-1/2 flex flex-col justify-center py-8 lg:py-0">
+                    <span class="inline-block px-4 py-1.5 text-sm font-medium bg-purple-100 text-purple-600 rounded-full mb-4">ABOUT ME</span>
+                    <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6">Crafting Digital <span class="text-purple-600">Experiences</span></h2>
+                    
+                    <p class="text-gray-600 mb-6 text-lg leading-relaxed">
+                        I'm a passionate Full Stack Developer with 1+ year of experience in building modern web applications. My journey in tech started with a simple "Hello World" and has quickly evolved into creating meaningful, scalable solutions for various projects.
+                    </p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-start group">
+                            <div class="flex-shrink-0 mt-1">
+                                <div class="flex items-center justify-center h-10 w-10 rounded-full bg-purple-100 text-purple-600 group-hover:bg-purple-600 group-hover:text-white transition-colors duration-300">
+                                    <i class="bi bi-code-slash text-lg"></i>
+                                </div>
+                            </div>
+                            <div class="ml-4">
+                                <h3 class="text-lg font-semibold text-gray-900">Full Stack Expertise</h3>
+                                <p class="mt-1 text-gray-600">End-to-end development from concept to deployment with modern JavaScript frameworks and cloud technologies.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start group">
+                            <div class="flex-shrink-0 mt-1">
+                                <div class="flex items-center justify-center h-10 w-10 rounded-full bg-blue-100 text-blue-600 group-hover:bg-blue-600 group-hover:text-white transition-colors duration-300">
+                                    <i class="bi bi-lightning-charge text-lg"></i>
+                                </div>
+                            </div>
+                            <div class="ml-4">
+                                <h3 class="text-lg font-semibold text-gray-900">Fast & Responsive</h3>
+                                <p class="mt-1 text-gray-600">Building lightning-fast applications with optimized performance and seamless user experiences.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start group">
+                            <div class="flex-shrink-0 mt-1">
+                                <div class="flex items-center justify-center h-10 w-10 rounded-full bg-green-100 text-green-600 group-hover:bg-green-600 group-hover:text-white transition-colors duration-300">
+                                    <i class="bi bi-shield-check text-lg"></i>
+                                </div>
+                            </div>
+                            <div class="ml-4">
+                                <h3 class="text-lg font-semibold text-gray-900">Secure & Scalable</h3>
+                                <p class="mt-1 text-gray-600">Implementing robust security measures and scalable architecture for growing businesses.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-8 flex flex-wrap gap-4">
+                        <a href="#contact" class="px-6 py-3 bg-purple-600 text-white font-medium rounded-lg hover:bg-purple-700 transition-colors duration-300 transform hover:-translate-y-1 shadow-lg hover:shadow-xl">
+                            Get In Touch
+                        </a>
+                        <a href="#portfolio" class="px-6 py-3 border-2 border-gray-200 text-gray-700 font-medium rounded-lg hover:bg-gray-50 transition-colors duration-300 transform hover:-translate-y-1">
+                            View My Work
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="py-20 bg-white scroll-mt-20 overflow-hidden">
+        <div class="container mx-auto px-6">
+            <!-- Section Header -->
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="inline-block px-4 py-1.5 text-sm font-medium bg-purple-100 text-purple-600 rounded-full mb-4">PORTFOLIO</span>
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">My <span class="text-purple-600">Creative Work</span></h2>
+                <p class="text-lg text-gray-600">Explore a collection of my latest projects and case studies</p>
+            </div>
+
+            <!-- Portfolio Filter -->
+            <div class="flex justify-center mb-12">
+                <div class="inline-flex flex-wrap justify-center gap-2 bg-gray-100 p-1.5 rounded-full">
+                    <button class="portfolio-filter px-6 py-2 rounded-full font-medium text-sm transition-all duration-300 active-filter" data-filter="all">
+                        All Work
+                    </button>
+                    <button class="portfolio-filter px-6 py-2 rounded-full font-medium text-sm text-gray-600 hover:text-purple-600 transition-all duration-300" data-filter="web">
+                        Web Design
+                    </button>
+                    <button class="portfolio-filter px-6 py-2 rounded-full font-medium text-sm text-gray-600 hover:text-purple-600 transition-all duration-300" data-filter="app">
+                        Mobile Apps
+                    </button>
+                    <button class="portfolio-filter px-6 py-2 rounded-full font-medium text-sm text-gray-600 hover:text-purple-600 transition-all duration-300" data-filter="design">
+                        UI/UX Design
+                    </button>
+                </div>
+            </div>
+
+            <!-- Portfolio Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Portfolio Item 1 -->
+                <div class="portfolio-item group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-500" data-category="web">
+                    <div class="relative overflow-hidden h-80">
+                        <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80" 
+                             alt="E-commerce Platform" 
+                             class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end p-6">
+                            <div class="translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+                                <span class="inline-block px-3 py-1 text-xs font-medium bg-purple-600 text-white rounded-full mb-2">Web Development</span>
+                                <h3 class="text-xl font-bold text-white mb-2">E-commerce Platform</h3>
+                                <p class="text-gray-200 text-sm">A full-featured online store with payment integration</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Portfolio Item 2 -->
+                <div class="portfolio-item group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-500" data-category="app">
+                    <div class="relative overflow-hidden h-80">
+                        <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80" 
+                             alt="Mobile App" 
+                             class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end p-6">
+                            <div class="translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+                                <span class="inline-block px-3 py-1 text-xs font-medium bg-blue-600 text-white rounded-full mb-2">Mobile App</span>
+                                <h3 class="text-xl font-bold text-white mb-2">Fitness Tracker</h3>
+                                <p class="text-gray-200 text-sm">Health and activity monitoring application</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Portfolio Item 3 -->
+                <div class="portfolio-item group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-500" data-category="design">
+                    <div class="relative overflow-hidden h-80">
+                        <img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1469&q=80" 
+                             alt="UI/UX Design" 
+                             class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end p-6">
+                            <div class="translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+                                <span class="inline-block px-3 py-1 text-xs font-medium bg-green-600 text-white rounded-full mb-2">UI/UX Design</span>
+                                <h3 class="text-xl font-bold text-white mb-2">Dashboard UI Kit</h3>
+                                <p class="text-gray-200 text-sm">Modern admin dashboard design system</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Portfolio Item 4 -->
+                <div class="portfolio-item group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-500" data-category="web">
+                    <div class="relative overflow-hidden h-80">
+                        <img src="https://images.unsplash.com/photo-1559028012-481c04fa702d?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1436&q=80" 
+                             alt="Web Application" 
+                             class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end p-6">
+                            <div class="translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+                                <span class="inline-block px-3 py-1 text-xs font-medium bg-purple-600 text-white rounded-full mb-2">Web App</span>
+                                <h3 class="text-xl font-bold text-white mb-2">Task Management</h3>
+                                <p class="text-gray-200 text-sm">Collaborative project management tool</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Portfolio Item 5 -->
+                <div class="portfolio-item group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-500" data-category="app">
+                    <div class="relative overflow-hidden h-80">
+                        <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80" 
+                             alt="Mobile App" 
+                             class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end p-6">
+                            <div class="translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+                                <span class="inline-block px-3 py-1 text-xs font-medium bg-blue-600 text-white rounded-full mb-2">Mobile App</span>
+                                <h3 class="text-xl font-bold text-white mb-2">Food Delivery</h3>
+                                <p class="text-gray-200 text-sm">On-demand food delivery application</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Portfolio Item 6 -->
+                <div class="portfolio-item group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-500" data-category="design">
+                    <div class="relative overflow-hidden h-80">
+                        <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80" 
+                             alt="Branding" 
+                             class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end p-6">
+                            <div class="translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+                                <span class="inline-block px-3 py-1 text-xs font-medium bg-green-600 text-white rounded-full mb-2">Branding</span>
+                                <h3 class="text-xl font-bold text-white mb-2">Brand Identity</h3>
+                                <p class="text-gray-200 text-sm">Complete brand identity and guidelines</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Load More Button -->
+            <div class="mt-12 text-center">
+                <button class="px-8 py-3 bg-gradient-to-r from-purple-600 to-indigo-600 text-white font-medium rounded-full hover:opacity-90 transition-opacity duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-1">
+                    Load More Projects
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section id="process" class="py-20 bg-gray-50 scroll-mt-20">
+        <div class="container mx-auto px-6">
+            <!-- Section Header -->
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="inline-block px-4 py-1.5 text-sm font-medium bg-purple-100 text-purple-600 rounded-full mb-4">PROCESS</span>
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">My Development <span class="text-purple-600">Process</span></h2>
+                <p class="text-lg text-gray-600">A structured approach to delivering exceptional results for every project.</p>
+            </div>
+
+            <!-- Process Timeline -->
+            <div class="relative">
+                <!-- Timeline line -->
+                <div class="hidden md:block absolute left-1/2 top-0 bottom-0 w-1 bg-gradient-to-b from-purple-500 to-blue-500 transform -translate-x-1/2"></div>
+                
+                <!-- Process Items -->
+                <div class="space-y-16 md:space-y-24">
+                    <!-- Process Item 1 -->
+                    <div class="relative flex flex-col md:flex-row items-center group">
+                        <div class="md:w-1/2 md:pr-16 mb-8 md:mb-0 text-center md:text-right">
+                            <div class="inline-block relative">
+                                <div class="absolute -inset-4 bg-purple-100 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                                <div class="relative p-4 bg-white rounded-2xl shadow-lg group-hover:shadow-xl transition-all duration-300">
+                                    <div class="w-16 h-16 bg-purple-100 text-purple-600 rounded-full flex items-center justify-center mx-auto md:ml-auto md:mr-0 mb-4">
+                                        <i data-lucide="search" class="w-8 h-8"></i>
+                                    </div>
+                                    <h3 class="text-xl font-bold text-gray-900 mb-2">Discovery</h3>
+                                    <p class="text-gray-600">Understanding your vision, goals, and requirements through detailed discussions and research.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="hidden md:block w-16 h-16 rounded-full bg-white border-4 border-purple-500 z-10 flex-shrink-0 flex items-center justify-center">
+                            <span class="text-2xl font-bold text-purple-600">01</span>
+                        </div>
+                        <div class="md:w-1/2 md:pl-16"></div>
+                    </div>
+
+                    <!-- Process Item 2 -->
+                    <div class="relative flex flex-col md:flex-row items-center group">
+                        <div class="md:w-1/2 md:pr-16 order-2 md:order-1">
+                            <!-- Empty on left side -->
+                        </div>
+                        <div class="hidden md:block w-16 h-16 rounded-full bg-white border-4 border-blue-500 z-10 flex-shrink-0 flex items-center justify-center order-1 md:order-2">
+                            <span class="text-2xl font-bold text-blue-600">02</span>
+                        </div>
+                        <div class="md:w-1/2 md:pl-16 order-3 text-center md:text-left mb-8 md:mb-0">
+                            <div class="inline-block relative">
+                                <div class="absolute -inset-4 bg-blue-100 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                                <div class="relative p-4 bg-white rounded-2xl shadow-lg group-hover:shadow-xl transition-all duration-300">
+                                    <div class="w-16 h-16 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center mx-auto md:mr-auto md:ml-0 mb-4">
+                                        <i data-lucide="layout" class="w-8 h-8"></i>
+                                    </div>
+                                    <h3 class="text-xl font-bold text-gray-900 mb-2">Planning</h3>
+                                    <p class="text-gray-600">Creating a detailed project roadmap, wireframes, and technical specifications.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Process Item 3 -->
+                    <div class="relative flex flex-col md:flex-row items-center group">
+                        <div class="md:w-1/2 md:pr-16 mb-8 md:mb-0 text-center md:text-right">
+                            <div class="inline-block relative">
+                                <div class="absolute -inset-4 bg-green-100 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                                <div class="relative p-4 bg-white rounded-2xl shadow-lg group-hover:shadow-xl transition-all duration-300">
+                                    <div class="w-16 h-16 bg-green-100 text-green-600 rounded-full flex items-center justify-center mx-auto md:ml-auto md:mr-0 mb-4">
+                                        <i data-lucide="code-2" class="w-8 h-8"></i>
+                                    </div>
+                                    <h3 class="text-xl font-bold text-gray-900 mb-2">Development</h3>
+                                    <p class="text-gray-600">Building your solution with clean, efficient, and maintainable code.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="hidden md:block w-16 h-16 rounded-full bg-white border-4 border-green-500 z-10 flex-shrink-0 flex items-center justify-center">
+                            <span class="text-2xl font-bold text-green-600">03</span>
+                        </div>
+                        <div class="md:w-1/2 md:pl-16"></div>
+                    </div>
+
+                    <!-- Process Item 4 -->
+                    <div class="relative flex flex-col md:flex-row items-center group">
+                        <div class="md:w-1/2 md:pr-16 order-2 md:order-1">
+                            <!-- Empty on left side -->
+                        </div>
+                        <div class="hidden md:block w-16 h-16 rounded-full bg-white border-4 border-indigo-500 z-10 flex-shrink-0 flex items-center justify-center order-1 md:order-2">
+                            <span class="text-2xl font-bold text-indigo-600">04</span>
+                        </div>
+                        <div class="md:w-1/2 md:pl-16 order-3 text-center md:text-left">
+                            <div class="inline-block relative">
+                                <div class="absolute -inset-4 bg-indigo-100 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                                <div class="relative p-4 bg-white rounded-2xl shadow-lg group-hover:shadow-xl transition-all duration-300">
+                                    <div class="w-16 h-16 bg-indigo-100 text-indigo-600 rounded-full flex items-center justify-center mx-auto md:mr-auto md:ml-0 mb-4">
+                                        <i data-lucide="rocket" class="w-8 h-8"></i>
+                                    </div>
+                                    <h3 class="text-xl font-bold text-gray-900 mb-2">Launch & Support</h3>
+                                    <p class="text-gray-600">Deploying your project and providing ongoing maintenance and support.</p>
+                                </div>
+                            </div>
+                </div>
+                </div>
+</section>
+
+    </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="py-20 bg-white scroll-mt-20">
+        <div class="container mx-auto px-6">
+            <!-- Section Header -->
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="inline-block px-4 py-1.5 text-sm font-medium bg-purple-100 text-purple-600 rounded-full mb-4">PRICING</span>
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">Simple, Transparent <span class="text-purple-600">Pricing</span></h2>
+                <p class="text-lg text-gray-600">Choose the perfect plan that fits your business needs</p>
+            </div>
+
+            <!-- Pricing Cards -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
+                <!-- Basic Plan -->
+                <div class="group bg-white rounded-2xl border-2 border-gray-100 overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-2">
+                    <div class="p-8 text-center">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-2">Single Service</h3>
+                        <p class="text-gray-600 mb-6">Ideal for small projects or single feature development</p>
+                        <div class="mb-8">
+                            <span class="text-4xl font-bold text-gray-900">₹500</span>
+                            <span class="text-gray-500">/hour</span>
+                        </div>
+                        <ul class="space-y-4 mb-8 text-left">
+                            <li class="flex items-center text-gray-600">
+                                <svg class="w-5 h-5 text-green-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                Frontend OR Backend OR Database
+                            </li>
+                            <li class="flex items-center text-gray-600">
+                                <svg class="w-5 h-5 text-green-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                Dedicated Support
+                            </li>
+                            <li class="flex items-center text-gray-600">
+                                <svg class="w-5 h-5 text-green-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                Regular Updates
+                            </li>
+                        </ul>
+                        <button class="w-full py-3 px-6 bg-white border-2 border-purple-600 text-purple-600 font-medium rounded-lg hover:bg-purple-50 transition-colors duration-300 get-started-btn" data-plan="Single Service" data-price="₹500/hour">
+                            Get Started
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Popular Plan -->
+                <div class="group relative bg-gradient-to-br from-purple-600 to-indigo-600 rounded-2xl overflow-hidden shadow-2xl transform hover:scale-105 transition-all duration-300">
+                    <div class="absolute top-4 right-4 bg-yellow-400 text-yellow-900 text-xs font-bold px-3 py-1 rounded-full">
+                        BEST VALUE
+                    </div>
+                    <div class="p-8 text-center text-white">
+                        <h3 class="text-2xl font-bold mb-2">Dual Services</h3>
+                        <p class="text-purple-100 mb-6">Perfect for medium projects requiring both frontend and backend</p>
+                        <div class="mb-8">
+                            <span class="text-4xl font-bold">₹800</span>
+                            <span class="text-purple-200">/hour</span>
+                        </div>
+                        <ul class="space-y-4 mb-8 text-left text-purple-50">
+                            <li class="flex items-center">
+                                <svg class="w-5 h-5 text-yellow-400 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                Frontend AND Backend
+                            </li>
+                            <li class="flex items-center">
+                                <svg class="w-5 h-5 text-yellow-400 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                Priority Support
+                            </li>
+                            <li class="flex items-center">
+                                <svg class="w-5 h-5 text-yellow-400 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                Weekly Updates
+                            </li>
+                            <li class="flex items-center">
+                                <svg class="w-5 h-5 text-yellow-400 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                Performance Optimization
+                            </li>
+                        </ul>
+                        <button class="w-full py-3 px-6 bg-white text-purple-600 font-medium rounded-lg hover:bg-gray-100 transition-colors duration-300 get-started-btn" data-plan="Dual Services" data-price="₹800/hour">
+                            Get Started
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Complete Package -->
+                <div class="group bg-white rounded-2xl border-2 border-gray-100 overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-2">
+                    <div class="p-8 text-center">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-2">Complete Package</h3>
+                        <p class="text-gray-600 mb-6">End-to-end solution for complex projects</p>
+                        <div class="mb-8">
+                            <span class="text-4xl font-bold text-gray-900">₹1000</span>
+                            <span class="text-gray-500">/hour</span>
+                        </div>
+                        <ul class="space-y-4 mb-8 text-left">
+                            <li class="flex items-center text-gray-600">
+                                <svg class="w-5 h-5 text-green-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                Frontend + Backend + Database
+                            </li>
+                            <li class="flex items-center text-gray-600">
+                                <svg class="w-5 h-5 text-green-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                24/7 Priority Support
+                            </li>
+                            <li class="flex items-center text-gray-600">
+                                <svg class="w-5 h-5 text-green-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                Daily Updates & Reports
+                            </li>
+                            <li class="flex items-center text-gray-600">
+                                <svg class="w-5 h-5 text-green-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                Advanced Analytics
+                            </li>
+                            <li class="flex items-center text-gray-600">
+                                <svg class="w-5 h-5 text-green-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                Dedicated Project Manager
+                            </li>
+                        </ul>
+                        <button class="w-full py-3 px-6 bg-purple-600 text-white font-medium rounded-lg hover:bg-purple-700 transition-colors duration-300 get-started-btn" data-plan="Complete Package" data-price="₹1000/hour">
+                            Get Started
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Additional Info -->
+            <div class="mt-16 text-center max-w-3xl mx-auto">
+                <p class="text-gray-600 mb-6">Need a custom solution? Let's discuss your project requirements and create a tailored package just for you.</p>
+                <button id="openContactModal" class="px-8 py-3 bg-gradient-to-r from-purple-600 to-indigo-600 text-white font-medium rounded-full hover:opacity-90 transition-opacity duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-1">
+                    Contact Me
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Form Modal -->
+    <div id="pricingModal" class="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50 hidden">
+        <div class="bg-white rounded-2xl p-8 w-full max-w-md mx-4 relative">
+            <button id="closePricingModal" class="absolute top-4 right-4 text-gray-500 hover:text-gray-700">
+                <i class="bi bi-x-lg"></i>
+            </button>
+            <h2 class="text-2xl font-bold text-gray-900 mb-2">Get Started with <span id="selectedPlan"></span></h2>
+            <p class="text-gray-600 text-sm mb-6">Fill in your details and we'll get back to you shortly</p>
+            <form id="pricingForm" action="https://api.web3forms.com/submit" method="POST" class="space-y-4">
+                <input type="hidden" name="access_key" value="2e53ba16-0e1f-424f-ad76-5522b348f8f2">
+                <input type="hidden" name="subject" value="New Plan Inquiry from Portfolio">
+                <input type="hidden" name="plan" id="planInput">
+                <input type="hidden" name="price" id="priceInput">
+                <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
+                <input type="hidden" name="redirect" value="https://web3forms.com/success">
+                
+                <div>
+                    <label for="pricingName" class="block text-sm font-medium text-gray-700 mb-1">Full Name <span class="text-red-500">*</span></label>
+                    <input type="text" id="pricingName" name="name" required 
+                           class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent"
+                           placeholder="Your name">
+                </div>
+                
+                <div>
+                    <label for="pricingEmail" class="block text-sm font-medium text-gray-700 mb-1">Email Address <span class="text-red-500">*</span></label>
+                    <input type="email" id="pricingEmail" name="email" required
+                           class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent"
+                           placeholder="your.email@example.com">
+                </div>
+                
+                <div>
+                    <label for="pricingMessage" class="block text-sm font-medium text-gray-700 mb-1">Your Message <span class="text-red-500">*</span></label>
+                    <textarea id="pricingMessage" name="message" rows="3" required
+                              class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent"
+                              placeholder="Tell me about your project..."></textarea>
+                </div>
+                
+                <button type="submit" class="w-full bg-purple-600 text-white py-2 px-4 rounded-lg hover:bg-purple-700 transition-colors duration-300">
+                    Send Message
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Contact Form Modal -->
+    <div id="contactModal" class="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50 hidden">
+        <div class="bg-white rounded-2xl p-8 w-full max-w-md mx-4 relative">
+            <button id="closeModal" class="absolute top-4 right-4 text-gray-500 hover:text-gray-700">
+                <i class="bi bi-x-lg"></i>
+            </button>
+            <h2 class="text-2xl font-bold text-gray-900 mb-2">Get in Touch</h2>
+            <p class="text-gray-600 text-sm mb-6">Fill in your details and we'll get back to you shortly</p>
+            <form id="contactForm" action="https://api.web3forms.com/submit" method="POST" class="space-y-4">
+                <input type="hidden" name="access_key" value="5ca21631-e59a-43db-9ed9-f7097dfe66c3">
+                <input type="hidden" name="subject" value="New Contact Form Submission from Portfolio">
+                <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
+                <input type="hidden" name="redirect" value="https://web3forms.com/success">
+                <div>
+                    <label for="name" class="block text-sm font-medium text-gray-700 mb-1">Full Name <span class="text-red-500">*</span></label>
+                    <input type="text" id="name" name="name" required 
+                           class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent"
+                           placeholder="Your name">
+                    <p class="text-red-500 text-xs mt-1 hidden" id="nameError">Please enter your name</p>
+                </div>
+                
+                <div>
+                    <label for="email" class="block text-sm font-medium text-gray-700 mb-1">Email Address <span class="text-red-500">*</span></label>
+                    <input type="email" id="email" name="email" required
+                           class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent"
+                           placeholder="your.email@example.com">
+                    <p class="text-red-500 text-xs mt-1 hidden" id="emailError">Please enter a valid email address</p>
+                </div>
+                
+                <div>
+                    <label for="phone" class="block text-sm font-medium text-gray-700 mb-1">Phone Number <span class="text-red-500">*</span></label>
+                    <div class="flex">
+                        <select id="countryCode" name="countryCode" 
+                                class="w-1/3 px-3 py-2 border border-r-0 border-gray-300 rounded-l-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent">
+                            <option value="+1">+1 (US)</option>
+                            <option value="+44">+44 (UK)</option>
+                            <option value="+91" selected>+91 (IN)</option>
+                            <option value="+61">+61 (AU)</option>
+                            <option value="+81">+81 (JP)</option>
+                        </select>
+                        <input type="tel" id="phone" name="phone" required
+                               class="w-full px-4 py-2 border border-l-0 border-gray-300 rounded-r-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent"
+                               placeholder="123-456-7890" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}">
+                    </div>
+                    <p class="text-red-500 text-xs mt-1 hidden" id="phoneError">Please enter a valid phone number (e.g., 123-456-7890)</p>
+                </div>
+                
+                <div>
+                    <label for="message" class="block text-sm font-medium text-gray-700 mb-1">Your Message</label>
+                    <textarea id="message" name="message" rows="3"
+                              class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent"
+                              placeholder="Tell me about your project..."></textarea>
+                </div>
+                
+                <button type="submit" 
+                        class="w-full bg-gradient-to-r from-purple-600 to-indigo-600 text-white py-3 px-6 rounded-lg font-medium hover:opacity-90 transition-opacity duration-300">
+                    Send Message
+                </button>
+            </form>
+            
+            <!-- Success Message -->
+            <div id="successMessage" class="hidden mt-6 p-4 bg-green-50 text-green-700 rounded-lg">
+                <div class="flex items-center">
+                    <i class="bi bi-check-circle-fill text-green-500 mr-2"></i>
+                    <p>Thank you! I'll get back to you soon.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <script>
+        // Pricing Form Functionality
+        const pricingModal = document.getElementById('pricingModal');
+        const closePricingModalBtn = document.getElementById('closePricingModal');
+        const getStartedBtns = document.querySelectorAll('.get-started-btn');
+        const selectedPlanElement = document.getElementById('selectedPlan');
+        const planInput = document.getElementById('planInput');
+        const priceInput = document.getElementById('priceInput');
+        
+        // Handle Get Started button clicks
+        getStartedBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const plan = btn.getAttribute('data-plan');
+                const price = btn.getAttribute('data-price');
+                
+                selectedPlanElement.textContent = plan;
+                planInput.value = plan;
+                priceInput.value = price;
+                
+                // Pre-fill the message with the selected plan
+                document.getElementById('pricingMessage').value = `I'm interested in the ${plan} (${price}). Please provide more information.`;
+                
+                pricingModal.classList.remove('hidden');
+                document.body.style.overflow = 'hidden';
+            });
+        });
+        
+        // Close pricing modal
+        closePricingModalBtn.addEventListener('click', () => {
+            pricingModal.classList.add('hidden');
+            document.body.style.overflow = 'auto';
+        });
+        
+        // Close when clicking outside the modal
+        window.addEventListener('click', (e) => {
+            if (e.target === pricingModal) {
+                pricingModal.classList.add('hidden');
+                document.body.style.overflow = 'auto';
+            }
+        });
+        
+        // Handle pricing form submission
+        document.getElementById('pricingForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Get the form data
+            const formData = new FormData(this);
+            
+            // Submit the form using fetch
+            fetch('https://api.web3forms.com/submit', {
+                method: 'POST',
+                body: formData
+            })
+            .then(response => response.json())
+            .then(data => {
+                if (data.success) {
+                    alert('Thank you for your interest! We will get back to you soon.');
+                    pricingModal.classList.add('hidden');
+                    document.body.style.overflow = 'auto';
+                    this.reset();
+                } else {
+                    alert('There was an error submitting the form. Please try again.');
+                }
+            })
+            .catch(error => {
+                console.error('Error:', error);
+                alert('There was an error submitting the form. Please try again.');
+            });
+        });
+
+        // Contact Form Functionality
+        const contactModal = document.getElementById('contactModal');
+        const openModalBtn = document.getElementById('openContactModal');
+        const closeModalBtn = document.getElementById('closeModal');
+        const contactForm = document.getElementById('contactForm');
+        const successMessage = document.getElementById('successMessage');
+        
+        // Format phone number
+        document.getElementById('phone').addEventListener('input', function(e) {
+            let x = e.target.value.replace(/\D/g, '').match(/(\d{0,3})(\d{0,3})(\d{0,4})/);
+            e.target.value = !x[2] ? x[1] : x[1] + '-' + x[2] + (x[3] ? '-' + x[3] : '');
+        });
+        
+        // Form submission handler
+        contactForm.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            
+            // Show loading state
+            const submitButton = contactForm.querySelector('button[type="submit"]');
+            const originalButtonText = submitButton.innerHTML;
+            submitButton.disabled = true;
+            submitButton.innerHTML = 'Sending...';
+            
+            try {
+                const formData = new FormData(contactForm);
+                const response = await fetch(contactForm.action, {
+                    method: 'POST',
+                    body: formData,
+                    headers: {
+                        'Accept': 'application/json'
+                    }
+                });
+                
+                const result = await response.json();
+                
+                if (result.success) {
+                    // Show success message
+                    successMessage.classList.remove('hidden');
+                    contactForm.reset();
+                    
+                    // Hide success message and close modal after 3 seconds
+                    setTimeout(() => {
+                        successMessage.classList.add('hidden');
+                        closeModal();
+                    }, 3000);
+                } else {
+                    throw new Error(result.message || 'Something went wrong');
+                }
+            } catch (error) {
+                console.error('Error:', error);
+                alert('There was an error sending your message. Please try again later.');
+            } finally {
+                submitButton.disabled = false;
+                submitButton.innerHTML = originalButtonText;
+            }
+        });
+        
+        // Open modal
+        openModalBtn.addEventListener('click', () => {
+            contactModal.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        });
+        
+        // Close modal
+        function closeModal() {
+            contactModal.classList.add('hidden');
+            document.body.style.overflow = 'auto';
+            contactForm.reset();
+            successMessage.classList.add('hidden');
+        }
+        
+        closeModalBtn.addEventListener('click', closeModal);
+        
+        // Close when clicking outside the modal
+        window.addEventListener('click', (e) => {
+            if (e.target === contactModal) {
+                closeModal();
+            }
+        });
+        
+        // Handle contact link click
+        document.getElementById('contactLink').addEventListener('click', (e) => {
+            e.preventDefault();
+            contactModal.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        });
+        
+        // Initialize Lucide Icons
+        lucide.createIcons();
+        
+        // Process section animation
+        document.addEventListener('DOMContentLoaded', () => {
+            const processItems = document.querySelectorAll('#process .relative.flex');
+            
+            const processObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('animate-fadeIn');
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, { threshold: 0.1 });
+            
+            processItems.forEach((item, index) => {
+                item.style.opacity = '0';
+                item.style.transform = 'translateY(30px)';
+                item.style.transition = `opacity 0.6s ease-out ${index * 0.2}s, transform 0.6s ease-out ${index * 0.2}s`;
+                processObserver.observe(item);
+            });
+        });
+        
+        // Portfolio Filtering
+        document.addEventListener('DOMContentLoaded', () => {
+            // Portfolio filter functionality
+            const filterButtons = document.querySelectorAll('.portfolio-filter');
+            const portfolioItems = document.querySelectorAll('.portfolio-item');
+            
+            filterButtons.forEach(button => {
+                button.addEventListener('click', () => {
+                    // Remove active class from all buttons
+                    filterButtons.forEach(btn => btn.classList.remove('active-filter', 'text-white', 'bg-purple-600'));
+                    filterButtons.forEach(btn => btn.classList.add('text-gray-600', 'hover:text-purple-600'));
+                    
+                    // Add active class to clicked button
+                    button.classList.add('active-filter', 'text-white', 'bg-purple-600');
+                    button.classList.remove('text-gray-600', 'hover:text-purple-600');
+                    
+                    const filter = button.getAttribute('data-filter');
+                    
+                    // Filter items
+                    portfolioItems.forEach(item => {
+                        if (filter === 'all' || item.getAttribute('data-category') === filter) {
+                            item.style.display = 'block';
+                            // Add animation
+                            item.style.animation = 'fadeIn 0.6s ease forwards';
+                        } else {
+                            item.style.display = 'none';
+                        }
+                    });
+                });
+            });
+            
+            // Intersection Observer for scroll animations
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('animate-fadeIn');
+                    }
+                });
+            }, observerOptions);
+            
+            // Observe portfolio items
+            document.querySelectorAll('.portfolio-item').forEach(item => {
+                observer.observe(item);
+            });
+            
+            // Add animations on page load
+            // Add hover effect for service cards
+            const serviceCards = document.querySelectorAll('#services .group');
+            serviceCards.forEach(card => {
+                card.addEventListener('mousemove', (e) => {
+                    const rect = card.getBoundingClientRect();
+                    const x = e.clientX - rect.left;
+                    const y = e.clientY - rect.top;
+                    
+                    const centerX = rect.width / 2;
+                    const centerY = rect.height / 2;
+                    
+                    const angleX = (y - centerY) / 20;
+                    const angleY = (centerX - x) / 20;
+                    
+                    card.style.transform = `perspective(1000px) rotateX(${angleX}deg) rotateY(${angleY}deg) translateZ(10px)`;
+                    card.style.boxShadow = `${-angleY}px ${angleX}px 20px rgba(0,0,0,0.1)`;
+                });
+                
+                card.addEventListener('mouseleave', () => {
+                    card.style.transform = 'perspective(1000px) rotateX(0) rotateY(0) translateZ(0)';
+                    card.style.boxShadow = '0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04)';
+                });
+            });
+            const elements = [
+                { selector: 'nav', delay: 0 },
+                { selector: 'span.bg-white', delay: 100 },
+                { selector: 'h1', delay: 200 },
+                { selector: 'p', delay: 300 },
+                { selector: 'button', delay: 400 },
+                { selector: '.relative.w-full', delay: 500 }
+            ];
+
+            elements.forEach(({ selector, delay }) => {
+                const element = document.querySelector(selector);
+                if (element) {
+                    element.style.opacity = '0';
+                    element.style.transform = 'translateY(20px)';
+                    element.style.transition = 'opacity 0.5s ease-out, transform 0.5s ease-out';
+                    
+                    setTimeout(() => {
+                        element.style.opacity = '1';
+                        element.style.transform = 'translateY(0)';
+                    }, delay);
+                }
+            });
+        });
+
+        // Slow spin animation for the badge
+        const style = document.createElement('style');
+        style.textContent = `
+            @keyframes spin-slow {
+                from { transform: rotate(0deg); }
+                to { transform: rotate(360deg); }
+            }
+            
+            @keyframes fadeIn {
+                from { 
+                    opacity: 0;
+                    transform: translateY(20px);
+                }
+                to { 
+                    opacity: 1;
+                    transform: translateY(0);
+                }
+            }
+            
+            @keyframes float {
+                0% { transform: translateY(0px); }
+                50% { transform: translateY(-15px); }
+                100% { transform: translateY(0px); }
+            }
+            
+            .portfolio-item {
+                opacity: 0;
+                animation: fadeIn 0.6s ease forwards;
+            }
+            
+            .portfolio-item:nth-child(1) { animation-delay: 0.1s; }
+            .portfolio-item:nth-child(2) { animation-delay: 0.2s; }
+            .portfolio-item:nth-child(3) { animation-delay: 0.3s; }
+            .portfolio-item:nth-child(4) { animation-delay: 0.4s; }
+            .portfolio-item:nth-child(5) { animation-delay: 0.5s; }
+            .portfolio-item:nth-child(6) { animation-delay: 0.6s; }
+            
+            .animate-float {
+                animation: float 6s ease-in-out infinite;
+            }
+            
+            .animate-spin-slow {
+                animation: spin-slow 20s linear infinite;
+            }
+            
+            /* Custom scrollbar for portfolio section */
+            .portfolio-container::-webkit-scrollbar {
+                height: 8px;
+            }
+            
+            .portfolio-container::-webkit-scrollbar-track {
+                background: #f1f1f1;
+                border-radius: 10px;
+            }
+            
+            .portfolio-container::-webkit-scrollbar-thumb {
+                background: #888;
+                border-radius: 10px;
+            }
+            
+            .portfolio-container::-webkit-scrollbar-thumb:hover {
+                background: #555;
+            }
+        `;
+        document.head.appendChild(style);
+    </script>
+
+    <!-- Footer -->
+    <footer class="bg-gradient-to-r from-indigo-900 to-purple-900 text-white pt-16 pb-8">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
+                <!-- About Column -->
+                <div class="col-span-1 lg:col-span-2">
+                    <h3 class="text-2xl font-bold mb-6 flex items-center">
+                        <span class="bg-gradient-to-r from-purple-400 to-indigo-400 text-transparent bg-clip-text">Full Stack Developer</span>
+                    </h3>
+                    <p class="text-gray-300 mb-6">Crafting beautiful digital experiences with clean, efficient code. Let's build something amazing together.</p>
+                    <div class="flex space-x-4">
+                        <a href="mailto:akthakur8080@gmail.com" class="w-12 h-12 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center transition-all duration-300 group">
+                            <i class="bi bi-envelope text-xl group-hover:scale-110 transition-transform"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-6">Quick Links</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-gray-300 hover:text-white transition-colors duration-200">Home</a></li>
+                        <li><a href="#services" class="text-gray-300 hover:text-white transition-colors duration-200">Services</a></li>
+                        <li><a href="#portfolio" class="text-gray-300 hover:text-white transition-colors duration-200">Portfolio</a></li>
+                        <li><a href="#about" class="text-gray-300 hover:text-white transition-colors duration-200">About Me</a></li>
+                        <li><a href="#pricing" class="text-gray-300 hover:text-white transition-colors duration-200">Pricing</a></li>
+                    </ul>
+                </div>
+
+                <!-- Newsletter -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-6">Newsletter</h4>
+                    <p class="text-gray-300 mb-4">Subscribe to get updates on my latest work and blog posts.</p>
+                    <form class="space-y-3">
+                        <div>
+                            <input type="email" placeholder="Your email address" 
+                                   class="w-full px-4 py-2 rounded-lg bg-white/10 border border-white/20 focus:outline-none focus:ring-2 focus:ring-purple-400 focus:border-transparent text-white placeholder-gray-400">
+                        </div>
+                        <button type="submit" class="w-full bg-gradient-to-r from-purple-500 to-indigo-500 text-white py-2 px-6 rounded-lg font-medium hover:opacity-90 transition-all duration-300">
+                            Subscribe
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Divider -->
+            <div class="border-t border-white/10 my-12"></div>
+
+            <!-- Bottom Bar -->
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-400 text-sm"> 2024 Full Stack Developer. All rights reserved.</p>
+                <div class="flex space-x-6 mt-4 md:mt-0">
+                    <a href="#" class="text-gray-400 hover:text-white text-sm transition-colors duration-200">Privacy Policy</a>
+                    <a href="#" class="text-gray-400 hover:text-white text-sm transition-colors duration-200">Terms of Service</a>
+                    <a href="#" class="text-gray-400 hover:text-white text-sm transition-colors duration-200">Cookies</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
